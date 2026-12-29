@@ -1,5 +1,5 @@
 # python codes
-# 🐍 Advanced Python
+# 🐍 python codes
 
 A professional collection of **Advanced Python concepts, practical examples, problem-solving techniques, and real-world projects**.
 
